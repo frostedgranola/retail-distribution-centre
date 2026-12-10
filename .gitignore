@@ -1,11 +1,16 @@
-# Build output: Maven regenerates this every time
+# Build output ---- Maven regenarates this every time
 target/
+
+# files the VS Code Java extension generates automatically
 .classpath
 .project
 .settings/
 .factorypath
 .vscode/
 
-
+# Ooperating system clutter
 Thumbs.db
 .DS_Store
+
+# built jar: distributed via git Releases, not committed
+*.jar
