@@ -4,18 +4,18 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <!-- 1. Identity: who made this project and what it's called -->
     <groupId>com.alexs</groupId>
     <artifactId>retail-distribution-system</artifactId>
     <version>1.0-SNAPSHOT</version>
 
-    <!-- 2. Settings -->
+    <!-- has to be java 21 or lower versions moan about some of the code -->
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
-    <!-- 3. Libraries we depend on -->
+
+    <!-- this is the testing thing it downloads it for you so you dont have to instal it -->
     <dependencies>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
@@ -25,7 +25,6 @@
         </dependency>
     </dependencies>
 
-    <!-- 4. Build tools, with versions pinned -->
     <build>
         <plugins>
             <plugin>
@@ -33,26 +32,12 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
             </plugin>
+            <!-- this one runs the tests -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
             </plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-jar-plugin</artifactId>
-                <version>3.4.2</version>
-                <configuration>
-                    <archive>
-                        <manifest>
-                            <mainClass>com.alexs.retail.Main</mainClass>
-                        </manifest>
-                    </archive>
-                </configuration>
         </plugins>
     </build>
 </project>
-
-
-
-
-
