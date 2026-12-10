@@ -1,1 +1,11 @@
+# Build output: Maven regenerates this every time
 target/
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+
+
+Thumbs.db
+.DS_Store
