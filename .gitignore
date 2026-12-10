@@ -1,0 +1,8 @@
+target/
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+Thumbs.db
+.DS_Store
